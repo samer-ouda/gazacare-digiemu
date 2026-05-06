@@ -1,0 +1,14 @@
+# GazaCare + DigiEmu
+
+A verifiable AI triage system using deterministic hashing and proof-based verification.
+
+## Features
+- Medical triage engine
+- Canonical snapshot
+- SHA-256 hashing
+- Receipt generation
+- PASS/FAIL verification
+
+## Run
+```bash
+uvicorn app.main:app --reload
